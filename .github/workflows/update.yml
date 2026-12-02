@@ -1,15 +1,20 @@
-name: Controle Tweede Kamer API
+name: Update Tweede Kamer agenda
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
 
 jobs:
-  controle:
+  agenda:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Controleer API
-        run: python controle.py
+      - name: Maak agenda
+        run: python maak_agenda.py
+
+      - name: Controleer bestand
+        run: ls -la
