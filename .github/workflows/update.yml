@@ -16,5 +16,8 @@ jobs:
       - name: Maak agenda
         run: python maak_agenda.py
 
-      - name: Controleer bestand
-        run: ls -la
+      - name: Sla agenda op
+        uses: EndBug/add-and-commit@v9
+        with:
+          message: "Update Tweede Kamer agenda"
+          add: "TweedeKamer_Commissiedebatten.ics"
