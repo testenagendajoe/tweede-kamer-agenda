@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tweede Kamer commissiedebatten//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7a83ed04-f623-45ef-9840-2125193a7d03@tweedekamer
+SUMMARY:EZ - Ruimtevaart (VERPLAATST NAAR 2 februari 2027)
+DTSTART:20261202T130000Z
+DTEND:20261202T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
+UID:ed850fd8-dac1-4438-afad-e76fd6c3c678@tweedekamer
+SUMMARY:OCW - Onderwijskwaliteit\, curriculum en basisvaardigheden
+DTSTART:20261202T130000Z
+DTEND:20261202T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap
+END:VEVENT
+BEGIN:VEVENT
+UID:50e1d252-5a1f-4a26-b930-01c179ca9d99@tweedekamer
+SUMMARY:LVVN - Mestbeleid  TOT NADER ORDER UITGESTELD
+DTSTART:20261202T140000Z
+DTEND:20261202T180000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Landbouw\, Visserij\, Voedselzekerheid en Natuur
+END:VEVENT
+BEGIN:VEVENT
+UID:4460429b-7f69-4bd9-a5d7-6d5e220fa88d@tweedekamer
+SUMMARY:LVVN - Klimaat en voedsel TOT NADER ORDER UITGESTELD
+DTSTART:20261203T100000Z
+DTEND:20261203T140000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Landbouw\, Visserij\, Voedselzekerheid en Natuur
+END:VEVENT
+BEGIN:VEVENT
+UID:de7c1ccd-9cf3-4c22-91ea-84fd4e585fe4@tweedekamer
+SUMMARY:I&W - Spoorveiligheid en ERTMS - verplaatst i.v.m. planning voortgangsrapportage ERTMS
+DTSTART:20261203T130000Z
+DTEND:20261203T160000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c5a64f-1ccd-4a4b-9d7b-98c8f76aac25@tweedekamer
+SUMMARY:I&W - Spoor
+DTSTART:20261203T130000Z
+DTEND:20261203T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a45ccf-bb5f-4f4f-a69c-b62280fdc03a@tweedekamer
+SUMMARY:LVVN - Landbouw- en Visserijraad (december)
+DTSTART:20261208T170000Z
+DTEND:20261208T210000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Landbouw\, Visserij\, Voedselzekerheid en Natuur
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4ceb44-ff61-4830-a672-68aeb5164d2f@tweedekamer
+SUMMARY:I&W - Spoorveiligheid en ERTMS
+DTSTART:20261209T100000Z
+DTEND:20261209T130000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:af21b30c-25aa-43de-8dc8-85d42b0053ae@tweedekamer
+SUMMARY:OCW - Mbo\, onderwijskwaliteit en studiefinanciering
+DTSTART:20261209T100000Z
+DTEND:20261209T140000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap
+END:VEVENT
+BEGIN:VEVENT
+UID:b026a78b-756a-427e-b04a-b28ee4101b42@tweedekamer
+SUMMARY:LVVN - Natuur
+DTSTART:20261209T140000Z
+DTEND:20261209T180000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Landbouw\, Visserij\, Voedselzekerheid en Natuur
+END:VEVENT
+BEGIN:VEVENT
+UID:7ffa2bdb-ba6e-486e-a1a8-998ad9eb42d5@tweedekamer
+SUMMARY:EZ - Midden- en kleinbedrijf 
+DTSTART:20261210T100000Z
+DTEND:20261210T140000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
+UID:94dfe3dc-57fd-4800-927b-d87ebcd624a8@tweedekamer
+SUMMARY:OCW - Passend onderwijs
+DTSTART:20261210T100000Z
+DTEND:20261210T153000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap
+END:VEVENT
+BEGIN:VEVENT
+UID:27ecdd13-725e-4b7e-99bc-6687036f23a8@tweedekamer
+SUMMARY:I&W - Externe veiligheid - omgezet in een schriftelijk overleg
+DTSTART:20261210T130000Z
+DTEND:20261210T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:bc02090d-ce8b-46c0-ab05-e3c5db93c977@tweedekamer
+SUMMARY:I&W - Verkeersveiligheid
+DTSTART:20261216T130000Z
+DTEND:20261216T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:dafaac18-0606-49b0-80a4-dd760e5af5d7@tweedekamer
+SUMMARY:EZ - Gevolgen AI voor het concurrentievermogen en de nationale veiligheid 
+DTSTART:20261216T150000Z
+DTEND:20261216T190000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
+UID:34a8f52f-023e-48da-8bf0-e0a718f647e3@tweedekamer
+SUMMARY:EZ - Innovatie 
+DTSTART:20270127T100000Z
+DTEND:20270127T140000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
+UID:920f4093-a5be-4182-9e57-32c353b1a675@tweedekamer
+SUMMARY:I&W - Duurzaam vervoer
+DTSTART:20270127T140000Z
+DTEND:20270127T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb13216-abee-4c13-a26e-68d377270f15@tweedekamer
+SUMMARY:EZ - Ruimtevaart 
+DTSTART:20270202T170000Z
+DTEND:20270202T210000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
+UID:8cb70a6a-abaa-42ec-bfc6-abe205d9a154@tweedekamer
+SUMMARY:VRO - Rijksvastgoedbedrijf en renovatie Binnenhof (verplaatst naar 10 februari 2027)
+DTSTART:20270203T143000Z
+DTEND:20270203T173000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening
+END:VEVENT
+BEGIN:VEVENT
+UID:e23264f9-7750-47e0-aae6-c98fb2b3d190@tweedekamer
+SUMMARY:I&W - Maritiem
+DTSTART:20270210T100000Z
+DTEND:20270210T130000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:c42b39ff-1208-45df-9d15-2ef38342c61b@tweedekamer
+SUMMARY:VRO - Rijksvastgoed en renovatie Binnenhof
+DTSTART:20270210T143000Z
+DTEND:20270210T173000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening
+END:VEVENT
+BEGIN:VEVENT
+UID:680cc1ec-35d2-40e6-b61c-a484d5161043@tweedekamer
+SUMMARY:DEF - Europese Defensiesamenwerking\, RBZ Defensie en NAVO Defensie ministeriële
+DTSTART:20270211T150000Z
+DTEND:20270211T180000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Defensie
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3a998e-83ad-4661-a50c-04db61d61498@tweedekamer
+SUMMARY:I&W - Wadden
+DTSTART:20270303T130000Z
+DTEND:20270303T160000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:7a274271-7cf6-436d-b185-640c1a884c5e@tweedekamer
+SUMMARY:I&W - Leefomgeving
+DTSTART:20270310T130000Z
+DTEND:20270310T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:9d82d908-72fb-44f7-acf1-1b945adca5f5@tweedekamer
+SUMMARY:I&W - Strategische keuzes bereikbaarheid
+DTSTART:20270324T130000Z
+DTEND:20270324T160000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:caf7fd66-c258-47d7-8ed6-073ffad1d09f@tweedekamer
+SUMMARY:I&W - Luchtvaart
+DTSTART:20270414T130000Z
+DTEND:20270414T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:7ab5a3e7-551b-448a-a1d8-af05f1bcf702@tweedekamer
+SUMMARY:I&W - Openbaar vervoer en taxi
+DTSTART:20270422T130000Z
+DTEND:20270422T160000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:299bc15b-3e1a-47f1-8d8c-3fe839ff2c84@tweedekamer
+SUMMARY:I&W - Externe veiligheid
+DTSTART:20270512T130000Z
+DTEND:20270512T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:b35b24d5-3186-4ff7-bdfd-89341dbc40a9@tweedekamer
+SUMMARY:I&W - Verkeersveiligheid
+DTSTART:20270519T130000Z
+DTEND:20270519T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:ad7c5ff7-b32a-4f78-a207-667783417035@tweedekamer
+SUMMARY:I&W - Spoor
+DTSTART:20270526T130000Z
+DTEND:20270526T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:3a69fd5a-c22d-4451-87de-8dd253bf5fa9@tweedekamer
+SUMMARY:I&W - Spoorveiligheid en ERTMS
+DTSTART:20270603T100000Z
+DTEND:20270603T130000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:eefe963c-a8a1-4b55-85b6-1ab262518f6c@tweedekamer
+SUMMARY:I&W - Water
+DTSTART:20270616T130000Z
+DTEND:20270616T170000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e7dae7-bcda-417f-be6f-424e84e74038@tweedekamer
+SUMMARY:I&W - Meerjarenprogramma Infrastructuur\, Ruimte en Transport (MIRT)
+DTSTART:20270630T123000Z
+DTEND:20270630T173000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+END:VCALENDAR
