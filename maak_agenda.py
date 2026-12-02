@@ -48,8 +48,8 @@ def parse_date(value):
 def get_all_activities():
     url = (
         BASE_URL
-        + "?$filter=Soort eq 'Commissiedebat'"
-        + " and Aanvangstijd ge 2026-12-02T00:00:00Z"
+        + "?$filter=Soort%20eq%20'Commissiedebat'"
+        + "%20and%20Aanvangstijd%20ge%202026-12-02T00:00:00Z"
         + "&$orderby=Aanvangstijd"
         + "&$format=json"
     )
