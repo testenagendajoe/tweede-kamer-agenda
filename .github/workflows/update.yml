@@ -1,0 +1,20 @@
+name: Update Tweede Kamer commissiedebatten agenda
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+jobs:
+  update-agenda:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate calendar
+        run: python maak_agenda.py
+
+      - name: Check generated file
+        run: ls -la *.ics
