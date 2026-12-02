@@ -13,8 +13,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate calendar
-        run: python maak_agenda.py
+        - name: Check committees
+        run: python check_commissies.py
 
-      - name: Check generated file
+        - name: Check generated file
         run: ls -la *.ics
