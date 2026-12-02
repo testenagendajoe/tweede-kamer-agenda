@@ -5,10 +5,8 @@ from pathlib import Path
 
 OUTPUT = "TweedeKamer_Commissiedebatten.ics"
 
-BASE_URL = (
-    "https://gegevensmagazijn.tweedekamer.nl/"
-    "OData/v5/Activiteit"
-)
+START_DATUM = datetime(2026, 12, 2, tzinfo=timezone.utc)
+EIND_DATUM = datetime(2027, 12, 31, 23, 59, tzinfo=timezone.utc)
 
 COMMISSIES = {
     "LVVN",
@@ -19,6 +17,12 @@ COMMISSIES = {
     "I&W",
     "EZ",
 }
+
+BASE_URL = (
+    "https://gegevensmagazijn.tweedekamer.nl/"
+    "OData/v5/Activiteit"
+)
+
 
 def escape(text):
     if not text:
@@ -31,26 +35,34 @@ def escape(text):
         .replace("\n", "\\n")
     )
 
+
+def parse_date(value):
+    if not value:
+        return None
+
+    return datetime.fromisoformat(
+        value.replace("Z", "+00:00")
+    )
+
+
 def get_all_activities():
     url = BASE_URL + "?$top=250&$format=json"
 
-    activities = []
+    results = []
 
     while url:
         with urllib.request.urlopen(url) as response:
             data = json.loads(response.read())
 
-        activities.extend(data["value"])
+        results.extend(data["value"])
 
         url = data.get("@odata.nextLink")
 
-    return activities
+    return results
 
 
-def to_ics_date(value):
-    dt = datetime.fromisoformat(
-        value.replace("Z", "+00:00")
-    )
+def ics_date(value):
+    dt = parse_date(value)
     return dt.strftime("%Y%m%dT%H%M%SZ")
 
 
@@ -58,7 +70,7 @@ print("Ophalen Tweede Kamer activiteiten...")
 
 activiteiten = get_all_activities()
 
-nu = datetime.now(timezone.utc)
+print("Aantal opgehaald:", len(activiteiten))
 
 ics = [
     "BEGIN:VCALENDAR",
@@ -71,34 +83,33 @@ aantal = 0
 
 for item in activiteiten:
 
+    # Alleen commissiedebatten
     if item.get("Soort") != "Commissiedebat":
         continue
 
     commissie = item.get("VoortouwCommissieAfkorting")
 
+    # Alleen gewenste commissies
     if commissie not in COMMISSIES:
         continue
 
-    start = item.get("Aanvangstijd")
+    start = parse_date(item.get("Aanvangstijd"))
 
     if not start:
         continue
 
-    start_dt = datetime.fromisoformat(
-        start.replace("Z", "+00:00")
-    )
-
-    if start_dt < nu:
+    # Alleen periode tot eind 2027
+    if start < START_DATUM or start > EIND_DATUM:
         continue
 
-    titel = item.get("Onderwerp", "Commissiedebat")
+    onderwerp = item.get("Onderwerp") or "Commissiedebat"
 
     ics.extend([
         "BEGIN:VEVENT",
         f"UID:{item['Id']}@tweedekamer",
-        f"SUMMARY:{escape(commissie + ' - ' + titel)}",
-        f"DTSTART:{to_ics_date(item['Aanvangstijd'])}",
-        f"DTEND:{to_ics_date(item['Eindtijd'])}",
+        f"SUMMARY:{escape(commissie + ' - ' + onderwerp)}",
+        f"DTSTART:{ics_date(item['Aanvangstijd'])}",
+        f"DTEND:{ics_date(item['Eindtijd'])}",
         f"LOCATION:{escape(item.get('Locatie'))}",
         f"DESCRIPTION:{escape(item.get('VoortouwCommissieNaam'))}",
         "END:VEVENT",
@@ -114,5 +125,5 @@ Path(OUTPUT).write_text(
     encoding="utf-8"
 )
 
-print("Klaar!")
-print("Aantal afspraken:", aantal)
+print("Agenda gemaakt:", OUTPUT)
+print("Aantal debatten:", aantal)
