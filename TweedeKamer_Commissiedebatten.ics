@@ -83,20 +83,20 @@ LOCATION:
 DESCRIPTION:vaste commissie voor Landbouw\, Visserij\, Voedselzekerheid en Natuur
 END:VEVENT
 BEGIN:VEVENT
+UID:588a052b-9847-4785-bbb0-0acda6cb29c8@tweedekamer
+SUMMARY:EZ - Midden- en kleinbedrijf (VERPLAATST naar 10 februari 2027 i.v.m. buitenlands staatsbezoek)
+DTSTART:20261210T100000Z
+DTEND:20261210T140000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
+END:VEVENT
+BEGIN:VEVENT
 UID:a024532f-b7f8-40a4-a7b9-5405f68c9f5c@tweedekamer
 SUMMARY:OCW - Passend onderwijs (verplaatst naar 11 februari 2027)
 DTSTART:20261210T100000Z
 DTEND:20261210T153000Z
 LOCATION:
 DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap
-END:VEVENT
-BEGIN:VEVENT
-UID:7ffa2bdb-ba6e-486e-a1a8-998ad9eb42d5@tweedekamer
-SUMMARY:EZ - Midden- en kleinbedrijf 
-DTSTART:20261210T100000Z
-DTEND:20261210T140000Z
-LOCATION:
-DESCRIPTION:vaste commissie voor Economische Zaken
 END:VEVENT
 BEGIN:VEVENT
 UID:27ecdd13-725e-4b7e-99bc-6687036f23a8@tweedekamer
@@ -161,6 +161,14 @@ DTSTART:20270210T100000Z
 DTEND:20270210T130000Z
 LOCATION:
 DESCRIPTION:vaste commissie voor Infrastructuur en Waterstaat
+END:VEVENT
+BEGIN:VEVENT
+UID:7ffa2bdb-ba6e-486e-a1a8-998ad9eb42d5@tweedekamer
+SUMMARY:EZ - Midden- en kleinbedrijf 
+DTSTART:20270210T140000Z
+DTEND:20270210T180000Z
+LOCATION:
+DESCRIPTION:vaste commissie voor Economische Zaken
 END:VEVENT
 BEGIN:VEVENT
 UID:c42b39ff-1208-45df-9d15-2ef38342c61b@tweedekamer
